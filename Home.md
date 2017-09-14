@@ -1,1 +1,21 @@
-Welcome to the testing wiki!
+# Welcome to the Testing wiki!
+
+Testing это приложение с открытым исходным кодом, которое разрабатывается группой ГБ.
+
+**Общение: [Telegram chat](GeekTesting)**
+
+## Направления:
+
+* Бэкэнд
+* Фронтэнд
+* Создание тематических тестов
+
+## Технологии:
+
+* PHP7
+* SASS + Bootstrap 4
+* JS 
+
+## Структура:
+
+TODO
