@@ -2,7 +2,7 @@
 
 Testing это приложение с открытым исходным кодом, которое разрабатывается группой ГБ.
 
-**Общение: [Telegram chat](GeekTesting)**
+**Общение: [Telegram chat](https://t.me/joinchat/EltlUAz1u8i1V2Y5c7Bc7w)**
 
 ## Направления:
 
